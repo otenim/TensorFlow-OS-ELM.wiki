@@ -7,19 +7,19 @@
 
 ## Mnist
 
-* input units: 28*28*1
+* input units: 28\*28\*1
 * output units: 10
 * type: classification
  
 ## Fashion Moist
 
-* input units: 28*28*1
+* input units: 28\*28\*1
 * output units: 10
 * type: classification
 
 ## Digits
 
-* input units: 8*8*1
+* input units: 8\*8\*1
 * output units: 10
 * type: classification
 
