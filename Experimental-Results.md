@@ -10,6 +10,64 @@
 * input units: 28\*28\*1
 * output units: 10
 * type: classification
+
+**batchsize:8**  
+<table>
+    <tr>
+        <th>units</th>
+        <th>loss</th>
+        <th>accuracy</th>
+        <th>init_time[sec]</th>
+        <th>seq_time[sec/batch]</th>
+        <th>pred_time[sec/batch]</th>
+    </tr>
+    <tr>
+        <td>512</td>
+        <td>0.014500</td>
+        <td>0.912500</td>
+        <td>0.184280</td>
+        <td>0.007870</td>
+        <td>0.001336</td>
+    </tr>
+    <tr>
+        <td>1024</td>
+        <td>0.011560</td>
+        <td>0.936460</td>
+        <td>0.881637</td>
+        <td>0.035346</td>
+        <td>0.002671</td>
+    </tr>
+    <tr>
+        <td>2048</td>
+        <td>0.009254</td>
+        <td>0.954280</td>
+        <td>9.804278</td>
+        <td>0.190437</td>
+        <td>0.004617</td>
+    </tr>
+</table>
+
+**batchsize:16**  
+<table>
+    <tr>
+        <th>loss</th>
+        <th>accuracy</th>
+        <th>init_time[sec]</th>
+        <th>seq_time[sec/batch]</th>
+        <th>pred_time[sec/batch]</th>
+    </tr>
+</table>
+
+**batchsize:32**  
+<table>
+    <tr>
+        <th>loss</th>
+        <th>accuracy</th>
+        <th>init_time[sec]</th>
+        <th>seq_time[sec/batch]</th>
+        <th>pred_time[sec/batch]</th>
+    </tr>
+</table>
  
 ## Fashion Moist
 
