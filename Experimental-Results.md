@@ -125,6 +125,114 @@
 * output units: 10
 * type: classification
 
+**batchsize:8**  
+<table>
+    <tr>
+        <th>units</th>
+        <th>loss</th>
+        <th>accuracy</th>
+        <th>init_time[sec]</th>
+        <th>seq_time[sec/batch]</th>
+        <th>pred_time[sec/batch]</th>
+    </tr>
+    <tr>
+        <td>512</td>
+        <td>0.014411</td>
+        <td>0.913810</td>
+        <td>0.195205</td>
+        <td>0.007701</td>
+        <td>0.001367</td>
+    </tr>
+    <tr>
+        <td>1024</td>
+        <td>0.011623</td>
+        <td>0.937060</td>
+        <td>0.860414</td>
+        <td>0.035277</td>
+        <td>0.002509</td>
+    </tr>
+    <tr>
+        <td>2048</td>
+        <td>0.009275</td>
+        <td>0.953920</td>
+        <td>9.958976</td>
+        <td>0.190832</td>
+        <td>0.004538</td>
+    </tr>
+</table>
+
+**batchsize:16**  
+<table>
+    <tr>
+        <th>units</th>
+        <th>loss</th>
+        <th>accuracy</th>
+        <th>init_time[sec]</th>
+        <th>seq_time[sec/batch]</th>
+        <th>pred_time[sec/batch]</th>
+    </tr>
+    <tr>
+        <td>512</td>
+        <td>0.014507</td>
+        <td>0.912640</td>
+        <td>0.180003</td>
+        <td>0.008781</td>
+        <td>0.001949</td>
+    </tr>
+    <tr>
+        <td>1024</td>
+        <td>0.011572</td>
+        <td>0.936850</td>
+        <td>0.899266</td>
+        <td>0.038499</td>
+        <td>0.003344</td>
+    </tr>
+    <tr>
+        <td>2048</td>
+        <td>0.009272</td>
+        <td>0.954150</td>
+        <td>10.044132</td>
+        <td>0.200786</td>
+        <td>0.006146</td>
+    </tr>
+</table>
+
+**batchsize:32**  
+<table>
+    <tr>
+        <th>units</th>
+        <th>loss</th>
+        <th>accuracy</th>
+        <th>init_time[sec]</th>
+        <th>seq_time[sec/batch]</th>
+        <th>pred_time[sec/batch]</th>
+    </tr>
+    <tr>
+        <td>512</td>
+        <td>0.014462</td>
+        <td>0.913230</td>
+        <td>0.182708</td>
+        <td>0.011161</td>
+        <td>0.002356</td>
+    </tr>
+    <tr>
+        <td>1024</td>
+        <td>0.011599</td>
+        <td>0.937150</td>
+        <td>0.882378</td>
+        <td>0.044032</td>
+        <td>0.004510</td>
+    </tr>
+    <tr>
+        <td>2048</td>
+        <td>0.009279</td>
+        <td>0.954230</td>
+        <td>10.036862</td>
+        <td>0.221784</td>
+        <td>0.009178</td>
+    </tr>
+</table>
+
 ## Digits
 
 * input units: 8\*8\*1
